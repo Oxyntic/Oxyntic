@@ -7,9 +7,3 @@
 ###
 
 <p data-importer="text" align="left">📚 I'm currently learning Computer Science in University<br>🎯 Goals: Network Engineer</p>
-
-###
-
-<h2 data-importer="text" align="left">I code with</h2>
-
-###
